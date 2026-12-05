@@ -76,8 +76,9 @@
 
 }
 
-.copyright {
-    min-width: 0;
+.footer-group {
+    margin-top: 32px;
+    max-width: 42rem;
 }
 
 .copyright p {
@@ -85,17 +86,9 @@
     font-family: 'Syne', serif;
 }
 
-.footer-associate {
-    margin-top: 6px;
-    font-size: 13px;
-    line-height: 1.5;
-    max-width: 28rem;
-}
-
 .up-arrow {
     font-size: 28px;
     cursor: pointer;
-    flex-shrink: 0;
 }
 
 @media(max-width:764px) {
@@ -124,15 +117,6 @@
     .contact-row {
         flex-direction: column;
         align-items: flex-start;
-    }
-
-    .footer-end {
-        align-items: flex-end;
-        gap: 16px;
-    }
-
-    .footer-associate {
-        max-width: none;
     }
 
 }
