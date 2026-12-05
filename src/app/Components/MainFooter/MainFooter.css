@@ -76,10 +76,14 @@
 
 }
 
+.footer-group {
+    margin-top: 32px;
+    max-width: 42rem;
+}
+
 .copyright p {
     font-size: 14px;
     font-family: 'Syne', serif;
-
 }
 
 .up-arrow {

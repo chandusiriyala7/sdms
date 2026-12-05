@@ -40,10 +40,14 @@ const MainFooter = () => {
           <div className="contact-item">
             <small>Address</small>
             <p>
-              <a href="https://maps.app.goo.gl/ge41QPGwaFKT5tGX9">F-2, MSS Enclave, Basha Street, Choolaimedu, Chennai, Tamil Nadu,
-              India</a>
+              <a href="https://maps.app.goo.gl/ge41QPGwaFKT5tGX9">No. 1 / F-2, MSS Enclave, Basha Street, Choolaimedu, Chennai, Tamil Nadu, India</a>
             </p>
           </div>
+        </div>
+
+        <div className="contact-item footer-group">
+          <small>Our group of companies</small>
+          <p>EDRC Global Computers, UAE & SS BB Marketing, Singapore</p>
         </div>
 
         {/* Bottom Horizontal Line */}
