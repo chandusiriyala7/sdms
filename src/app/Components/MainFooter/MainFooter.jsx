@@ -46,8 +46,13 @@ const MainFooter = () => {
         </div>
 
         <div className="contact-item footer-group">
-          <small>Our group of companies</small>
-          <p>EDRC Global Computers, UAE & SS BB Marketing, Singapore</p>
+          <small>Our Branches</small>
+          <p>
+            <a href="https://share.google/vJJD4E1IM2kr8sRsG" target="_blank" rel="noopener noreferrer">
+              EDRC Global Computers, UAE &<br />
+              SS BB Marketing, Singapore
+            </a>
+          </p>
         </div>
 
         {/* Bottom Horizontal Line */}
