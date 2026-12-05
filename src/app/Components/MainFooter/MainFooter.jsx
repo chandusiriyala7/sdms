@@ -52,6 +52,9 @@ const MainFooter = () => {
         <div className="footer-end">
           <div className="copyright">
             <p>© {year} SDMS</p>
+            <p className="footer-associate">
+              An associate of EDRC Global Computers, UAE & SS BB Marketing, Singapore
+            </p>
           </div>
           <div
             className="up-arrow"
